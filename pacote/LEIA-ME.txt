@@ -1,0 +1,47 @@
+TRADUÇÃO PT-BR - FINAL FANTASY VII (Steam)
+==========================================
+Feita pela Lumen Connection - https://lumenconnection.com.br/mods
+
+O que está traduzido:
+- Todos os diálogos do jogo (cidades, história, tutoriais, menus de escolha)
+- Menus (Itens, Magia, Matéria, Equipar, Status, Config., Salvar...)
+- Nomes e descrições de itens, magias, matérias, armas e acessórios
+- Mensagens de batalha, nomes de inimigos e de ataques
+- Mensagens do mapa-múndi
+
+Os nomes de personagens e lugares (Cloud, Midgar, Junon...) foram mantidos.
+
+Este pacote não traz arquivos do jogo. Ele traz só um patch com as
+diferenças (traducao.ptbr), que o instalador aplica nos arquivos do seu
+próprio jogo. Por isso você precisa ter o FINAL FANTASY VII da Steam
+instalado e com os arquivos originais.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Extraia este .zip numa pasta qualquer.
+3. Dê dois cliques em INSTALAR.bat.
+   O instalador acha o jogo sozinho pela Steam. Se não achar, ele abre uma
+   janela para você escolher a pasta "FINAL FANTASY VII Steam Edition".
+   A instalação leva menos de um minuto.
+4. Abra o jogo. No launcher, deixe o idioma em ENGLISH.
+   (O texto em inglês foi substituído pelo português.)
+
+Se o instalador disser que um arquivo "não é o original esperado", na
+Steam clique com o botão direito no jogo > Propriedades > Arquivos
+instalados > Verificar integridade dos arquivos, e rode o INSTALAR.bat
+de novo.
+
+COMO DESINSTALAR
+Dê dois cliques em DESINSTALAR.bat. Os arquivos originais, guardados na
+pasta "backup_traducao_ptbr" dentro da pasta do jogo, voltam para o lugar.
+Outra opção: na Steam, botão direito no jogo > Propriedades > Arquivos
+instalados > Verificar integridade dos arquivos.
+
+OBSERVAÇÕES
+- Os saves continuam funcionando normalmente, com ou sem a tradução.
+- Alguns poucos nomes de ataques de inimigos ficaram em inglês porque não
+  cabiam no espaço do arquivo de batalha.
+- Se alguma janela de diálogo cortar texto, anote o lugar do jogo e avise.
+
+Tradução de fã, sem afiliação com a Square Enix. FINAL FANTASY é marca
+registrada da Square Enix.
